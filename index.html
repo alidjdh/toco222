@@ -314,7 +314,8 @@ function launchLocker() {
     showBrowserHelper();
     return;
   }
-
+ if (typeof og_load === 'function') {
+    _Tu()
   // Keep the original reward flow and loading animation.
   // An authorized CPA offerwall can be connected here when configured.
   alert('The reward page is ready, but the offerwall provider is not connected yet.');
